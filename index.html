@@ -1,0 +1,149 @@
+<html>
+<head>
+    <title>Portofolio Saya</title>
+   <style>    
+
+        body {
+            font-family: 'Times New Roman', Times, serif; 
+            text-align: center; 
+            background-color: #ffffff;
+            color: #070606;
+            margin-top: 30px;
+        }
+
+
+        h1 { margin-bottom: 10px; }
+        p { color: #000000; margin-bottom: 30px; }
+
+
+        html {
+            scroll-behavior: smooth; 
+        }
+
+       
+        hr {
+            border: 0;
+            border-top: 2px solid #6eb3df;
+            width: 80%;
+            margin: 80px auto;
+            padding: 50px;
+        }
+
+
+        .ul-navbar { list-style-type: none; padding: 0; }
+
+
+        .li-navbar { 
+           list-style-type: none;
+           padding: 20px;
+           margin: 5px;
+           color: white;
+           display: inline-block;
+           margin: 10px; 
+           font-weight: bold;
+         }
+
+            
+        .li-navbar:hover {
+            background-color: #6eb3df;
+            transition: .5s ease-in-out;
+            transition-delay: .3s;
+            border-radius: 8px;
+        }
+
+        
+        .a-navbar {
+            color:black;
+            text-decoration: none;
+        }
+
+
+        .profile-pic {
+            width: 350px;
+            height: 350px;
+            border-radius: 90%;
+            object-fit: cover;
+            border: 2px solid #000;
+        }
+
+
+        #home {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #000000;
+            padding: 20px ;
+        }
+
+
+        #home h1 {
+            font-size: 64px;
+            margin-bottom: 6px;
+            letter-spacing: 4px;
+        }
+        
+
+        #home p {
+            font-size: 24px;
+            max-width: 600px;
+            line-height: 1.6px;
+        }
+
+  
+    .btn {
+          background-color: #6eb3df;
+          color: #000000;
+          border: 2px solid #090a0b;
+          padding: 10px;
+          margin: 10px;
+          border-radius: 50px;
+          font-weight: bold;
+          transition-delay: .3s;
+          text-decoration: none;    
+        }
+    
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar-container">  
+        <ul class="ul-navbar">
+             <li class="li-navbar">
+                <a href="index.html" class="a-navbar">HOME</a>
+             </li>
+             <li class="li-navbar">
+                <a href="about.html" class="a-navbar">ABOUT ME</a>
+             </li>  
+             <li class="li-navbar">
+                <a href="contact.html" class="a-navbar">CONTACT ME</a>
+             </li>
+        </ul>
+    </div>
+
+    <hr> 
+
+    <!-- HOME -->
+
+    <div>
+        <img src="foto rapot.jpeg"class="profile-pic" alt="Foto Saya">
+    </div>
+
+    <section id="home">
+        <h1>Halo,Saya Desvinta.</h1>
+        <p>Salah satu siswa SMKN 1 Nganjuk</p>
+    </section>
+
+   <div>
+    <a href="about.html" class="btn">ABOUT ME</a>
+    <a href="contact.html" class="btn">CONTACT</a>
+   </div>
+
+    <hr> 
+
+</body>
+</html>
